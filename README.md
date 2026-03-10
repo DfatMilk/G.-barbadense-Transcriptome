@@ -1,1 +1,1 @@
-# G.-barbadense-Transcriptome
+# G.barbadense-Transcriptome
